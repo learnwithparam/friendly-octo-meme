@@ -13,6 +13,7 @@ dependencies = [
     "requests>=2.31.0",
     "pandas>=2.0.0",
     "matplotlib>=3.7.0",
+    "ipywidgets>=8.0.0",
 ]
 
 [tool.hatch.build.targets.wheel]
